@@ -1,12 +1,14 @@
 # Patent Mailroom Assistant
 
-An educational backend for handling incoming patent correspondence: take an email or loose files, attach them to a patent case, and record the resulting tasks after human review. Built with Python, FastAPI, SQLAlchemy and PostgreSQL.
+A Python API for managing patent cases and preparing incoming correspondence for review.
 
-This is a personal learning project. All sample data is synthetic.
+> This repository contains the **public prototype**. Future development may take place privately.
+
+For example, when a patent agent sends a cover letter and an office action in one email, the API lists the original message and both PDFs separately. Each PDF retains a reference to the source email. [See the example request and response](#file-preparation-1).
+
+Built with FastAPI, SQLAlchemy and PostgreSQL. All sample data is synthetic.
 
 ## Status
-
-The project is in progress. The table below shows what the code does today.
 
 | Area | State |
 | --- | --- |
